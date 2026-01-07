@@ -1,0 +1,5 @@
+To characterize the user's "Audio aura" I would start by still determining it by looking at the energy, the valence and the danceability,
+however I would also take into account the tempo of each song as it is most likely correlated to the vibes of the song, a higher tempo
+for example tend to indicates a more energy filled vibe in the song; Besides that rather than a simple average i would also take into account
+other factors, such as likes, playlists, favorites and the numbers of listens too as it might vary a lot from song to song, this way we
+could go on and calculate a weighted average which would provide us with a more accurate reading of the final user's "Audio aura".
